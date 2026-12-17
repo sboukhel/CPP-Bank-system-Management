@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.webp" alt="C++ Bank Management System banner" width="100%" />
+  <img src="assets/banner.png" alt="C++ Bank Management System banner" width="100%" />
 </p>
 
 <h1 align="center">C++ Bank Management System</h1>
